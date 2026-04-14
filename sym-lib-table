@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "jalb")(type "KiCad")(uri "/home/jadeb/workspace/KiCad/all_symbols/jalb/jalb.kicad_sym")(options "")(descr ""))
+  (lib (name "DSC6001CI2A-016.0000T")(type "KiCad")(uri "/home/jadeb/workspace/KiCad/symbols/oscillator/DSC6001CI2A_016_0000T/DSC6001CI2A-016.0000T.kicad_sym")(options "")(descr ""))
+  (lib (name "temp")(type "KiCad")(uri "/home/jadeb/workspace/KiCad/all_symbols/jalb/temp/ul_ICE40UP5K-SG48I/KiCADv6/2026-02-23_04-15-44.kicad_sym")(options "")(descr ""))
+)
