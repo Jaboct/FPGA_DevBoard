@@ -22,13 +22,16 @@ FPGA Development Board created using **KiCad**.
 (Downloads PDF)
 ![Schematic PDF](https://github.com/Jaboct/FPGA_DevBoard/releases/download/Resources/FPGA_DevBoard.pdf)
 
+Front PCB:
 ![Front PCB](https://github.com/Jaboct/FPGA_DevBoard/releases/download/Resources/front_pcb.png)
 
+Front 3d Render:
 ![Front 3d](https://github.com/Jaboct/FPGA_DevBoard/releases/download/Resources/front_3d.png)
 
-
+Back PCB:
 ![Back PCB](https://github.com/Jaboct/FPGA_DevBoard/releases/download/Resources/back_pcb.png)
 
+Back 3d Render:
 ![Back 3d](https://github.com/Jaboct/FPGA_DevBoard/releases/download/Resources/back_3d.png)
 
 

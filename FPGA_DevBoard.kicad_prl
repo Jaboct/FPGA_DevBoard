@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 2,
+    "active_layer": 0,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
@@ -31,9 +31,8 @@
       "Net-(U2-ADBUS3)",
       "Net-(U2-ADBUS0)",
       "VCORE",
-      "Net-(U2-VPLL)",
+      "unconnected-(J_USB1-D--PadA7)",
       "Net-(U2-REF)",
-      "unconnected-(J_USB1-D--PadB7)",
       "unconnected-(J_USB1-D+-PadB6)",
       "Net-(U2-~{RESET})",
       "CFG_SCK",
@@ -78,7 +77,7 @@
       "PIN_28",
       "PIN_31"
     ],
-    "high_contrast_mode": 2,
+    "high_contrast_mode": 0,
     "net_color_mode": 1,
     "opacity": {
       "images": 0.6,
